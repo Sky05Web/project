@@ -75,3 +75,55 @@
     transform: scale(1.05);
     box-shadow: 0 10px 20px rgba(255, 107, 107, 0.4);
 }
+
+/* iPad Mini */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .services-page h2 {
+        font-size: 2.2rem;
+    }
+    
+    .services-grid {
+        gap: 1.5rem;
+        padding: 0 1.5rem;
+    }
+    
+    .service-card {
+        padding: 1.5rem;
+        min-height: 250px;
+    }
+    
+    .service-card h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Samsung Galaxy S8+ */
+@media (max-width: 360px) {
+    .services-page {
+        padding: 1rem 0;
+    }
+    
+    .services-page h2 {
+        font-size: 1.6rem;
+        margin-bottom: 2rem;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+        padding: 0 1rem;
+        gap: 1rem;
+    }
+    
+    .service-card {
+        padding: 1rem;
+        min-height: auto;
+    }
+    
+    .service-card h3 {
+        font-size: 1.1rem;
+    }
+    
+    .service-card p {
+        font-size: 0.9rem;
+    }
+}

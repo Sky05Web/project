@@ -33,3 +33,50 @@
     border-radius: 10px;
     transition: width 0.5s;
 }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .skills-page {
+        padding: 1.5rem;
+    }
+    
+    .skills-page h2 {
+        font-size: 2rem;
+    }
+    
+    .skill h3 {
+        font-size: 1rem;
+    }
+    
+    .progress-bar {
+        height: 15px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .skills-page {
+        padding: 2rem;
+    }
+    
+    .skills-page h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .skills-page {
+        padding: 1rem;
+    }
+    
+    .skills-page h2 {
+        font-size: 1.6rem;
+    }
+    
+    .skill h3 {
+        font-size: 0.9rem;
+    }
+    
+    .progress-bar {
+        height: 12px;
+    }
+}

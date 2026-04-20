@@ -11,16 +11,24 @@
 <body>
     <header>
         <div class="logo">My Logo</div>
-        <nav>
+        <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+        <label for="menu-checkbox" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </label>
+        <nav id="navbar">
             <ul>
                 <li><a href="/index.html">Home</a></li>
                 <li><a href="/about.html">About</a></li>
                 <li><a href="/skills.html">Skills</a></li>
                 <li><a href="/services.html">Services</a></li>
+                <li><a href="/project.html">Project</a></li>
                 <li><a href="/contact.html">Contact</a></li>
+                <li>
+                    <input type="checkbox" id="theme-checkbox" class="theme-checkbox">
+                    <label for="theme-checkbox" class="theme-label">Day/Night</label>
+                </li>
             </ul>
         </nav>
-        <button id="theme-toggle">Day/Night Mode</button>
     </header>
 
     <main>
@@ -47,6 +55,7 @@
     <footer>
         <p>&copy; 2026 Aakash. All rights reserved.</p>
         <div class="footer-icons">
+            <a href="tel:+1234567890" aria-label="Call"><i class="fas fa-phone"></i></a>
             <a href="mailto:your.email@example.com" aria-label="Mail"><i class="fas fa-envelope"></i></a>
             <a href="https://wa.me/1234567890" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
         </div>
